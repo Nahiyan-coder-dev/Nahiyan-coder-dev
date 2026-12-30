@@ -15,4 +15,9 @@
 
 `HTML` `CSS` `JavaScript` `Android` `APK Modding` `Reverse Engineering` `Cartoon Animation`
 
+## 📬 যোগাযোগ
+
+- 📱 Telegram: [@NAHIYAN6969](https://t.me/NAHIYAN6969)
+- 👑 RED√LIST: [t.me/redguild](https://t.me/redguild)
+
 > ✨ বানাতে বানাতেই শিখি, শিখতে শিখতেই বানাই! ✨
