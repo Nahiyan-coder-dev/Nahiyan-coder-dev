@@ -6,11 +6,9 @@
 
 ## 🌈 আমার কাজ
 
-- 🎬 **রঙতুলি কার্টুন অফিসিয়াল** — সব বয়সের জন্য বাংলা কার্টুন
-  👉 https://www.youtube.com/@RongtuliCartoonOfficial
 - 📱 **ZIP Unlock** — ZIP / 7z / RAR পাসওয়ার্ড রিকভারি অ্যাপ
 - 🔐 **Emoji-Secret-Hub** — ইমোজি দিয়ে গোপন বার্তা লেখার অ্যাপ
-  👉 https://github.com/Nahiyan-coder-dev/Emoji-Secret-Hub
+  👉 https://nahiyan-coder-dev.github.io/Emoji-Secret-Hub/
 - 🛠️ আরও অ্যাপ: Wordlist Creator, C-Craft (মোবাইল গেম), Mirror
 
 ## 💡 আমি যা নিয়ে কাজ করি
