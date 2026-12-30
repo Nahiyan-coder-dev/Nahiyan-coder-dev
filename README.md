@@ -1,16 +1,20 @@
-## Hi there 👋
+# আসসালামু আলাইকুম! 👋 আমি নাহিয়ান 💻✨
 
-<!--
-**Nahiyan-coder-dev/Nahiyan-coder-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 **রঙতুলি কার্টুন অফিসিয়ালের নির্মাতা** | 📱 **App Developer** | 👑 **CEO, RED√LIST**
 
-Here are some ideas to get you started:
+ঢাকা, বাংলাদেশ থেকে 🇧🇩 — আমি অ্যাপ বানাই, কার্টুন বানাই, আর নতুন নতুন জিনিস নিয়ে পরীক্ষা করতে ভালোবাসি 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌈 আমার কাজ
+
+- 🎬 **রঙতুলি কার্টুন অফিসিয়াল** — সব বয়সের জন্য বাংলা কার্টুন
+  👉 https://www.youtube.com/@RongtuliCartoonOfficial
+- 📱 **ZIP Unlock** — ZIP / 7z / RAR পাসওয়ার্ড রিকভারি অ্যাপ
+- 🔐 **Emoji-Secret-Hub** — ইমোজি দিয়ে গোপন বার্তা লেখার অ্যাপ
+  👉 https://github.com/Nahiyan-coder-dev/Emoji-Secret-Hub
+- 🛠️ আরও অ্যাপ: Wordlist Creator, C-Craft (মোবাইল গেম), Mirror
+
+## 💡 আমি যা নিয়ে কাজ করি
+
+`HTML` `CSS` `JavaScript` `Android` `APK Modding` `Reverse Engineering` `Cartoon Animation`
+
+> ✨ বানাতে বানাতেই শিখি, শিখতে শিখতেই বানাই! ✨
